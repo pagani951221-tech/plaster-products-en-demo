@@ -21,3 +21,11 @@ img/star.jpg  @emilyirenephotoco  https://unsplash.com/photos/e42UbhubzRo
 img/ballroom.jpg  @thayjesus  https://unsplash.com/photos/A_v8-UNelCc
 img/chandelier.jpg  @thayjesus  https://unsplash.com/photos/WXbkKin28U4
 img/coffers.jpg  @potokvarte  https://unsplash.com/photos/ylQG3WYZAC8
+
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-25
+stove  / https://unsplash.com/photos/Arsnm0NzaTE
+rose   / https://unsplash.com/photos/Cp9Pribn1vA
+hands  / https://unsplash.com/photos/Re1O5byZ8bY
+coffer / https://unsplash.com/photos/QtXIrktd5MM
+column / https://unsplash.com/photos/2LCy16Bfj7w
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. No AI-generated images.
