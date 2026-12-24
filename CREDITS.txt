@@ -1,0 +1,23 @@
+On the page
+img/burner.jpg, img/burner-m.webp  @claybanks  https://unsplash.com/photos/D-KyoOIZtmM
+Free Unsplash License (https://unsplash.com/license). A stand-in, not the shop's own work.
+
+Drawn by this site
+scene.js (source in src/: scene.js, relief.js, bench.js, room.js), leaf.bin (carved by src/leaf.py): the ceiling rose, the mould, the cornice and the room
+rose.js, trace.js, hearth.js: the hearth. img/s-*: tile and edge swatches
+img/s0*, s1 to s4, rose.webp, still-hearth*: still pictures of the same scenes, shown while loading and in browsers without 3D (src/stills.py)
+
+three.js 0.187 - MIT licence
+Fonts: Young Serif, Hanken Grotesk - SIL Open Font License (Google Fonts)
+
+In the folder but no longer on the page
+style.css, site.js, core.css, core.js, bench.js, viewer.js, smooth.js, perf.js, lenis.min.js (Lenis 1.3.32, MIT), new.html
+img/still-bench*, still-ceil*, still-rose*, still-samples*, img/thick-*, img/light.webp
+Photos, free Unsplash License:
+img/fireplace.jpg, fireplace-m.webp  @rampazzogabriele  https://unsplash.com/photos/74GjpiGHEGA
+img/panels.jpg, panels-m.webp  @arturopala  https://unsplash.com/photos/QtXIrktd5MM
+img/rose.jpg  @antonghost  https://unsplash.com/photos/u1OwYq7h384
+img/star.jpg  @emilyirenephotoco  https://unsplash.com/photos/e42UbhubzRo
+img/ballroom.jpg  @thayjesus  https://unsplash.com/photos/A_v8-UNelCc
+img/chandelier.jpg  @thayjesus  https://unsplash.com/photos/WXbkKin28U4
+img/coffers.jpg  @potokvarte  https://unsplash.com/photos/ylQG3WYZAC8
