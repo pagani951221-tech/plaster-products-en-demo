@@ -4284,7 +4284,7 @@ vec3 petals(vec2 p,vec3 o,float l){
 float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}
 vec2 vog(int i,int n,float a){float r=sqrt((float(i)+.5)/float(n)),t=float(i)*2.3999632+a;return r*vec2(cos(t),sin(t));}
 // the shadow of the rubber, wider the further it falls
-float sheet(vec3 P,float b){if(sOn<.5)return 1.;vec3 c=(SM*vec4(P,1.)).xyz*.5+.5;if(c.x<.03||c.y<.03||c.x>.97||c.y>.97)return 1.;float a=ign(gl_FragCoord.xy)*6.2831853,bd=0.,n=0.;for(int i=0;i<8;i++){float z=textureLod(tS,c.xy+vog(i,8,a)*vec2(.0166,.026),0.).r;if(z<c.z-b){bd+=z;n+=1.;}}if(n<.5)return 1.;float r=clamp((c.z-bd/n)*.24,.0010,.030),s=0.;for(int i=0;i<PCF;i++)s+=step(c.z-b,textureLod(tS,c.xy+vog(i,PCF,a)*r*vec2(.638,1.),0.).r);return s/float(PCF);}
+float sheet(vec3 P,float b){if(sOn<.5)return 1.;vec3 c=(SM*vec4(P,1.)).xyz*.5+.5;if(c.x<.03||c.y<.03||c.x>.97||c.y>.97||c.z>1.)return 1.;float a=ign(gl_FragCoord.xy)*6.2831853,bd=0.,n=0.;for(int i=0;i<8;i++){float z=textureLod(tS,c.xy+vog(i,8,a)*vec2(.0166,.026),0.).r;if(z<c.z-b){bd+=z;n+=1.;}}if(n<.5)return 1.;float r=clamp((c.z-bd/n)*.24,.0010,.030),s=0.;for(int i=0;i<PCF;i++)s+=step(c.z-b,textureLod(tS,c.xy+vog(i,PCF,a)*r*vec2(.638,1.),0.).r);return s/float(PCF);}
 vec3 envi(vec3 r,float ro){vec3 c=mix(vec3(.34,.32,.29),vec3(.46,.52,.60),smoothstep(-.4,.9,r.z));float d=max(dot(r,vec3(${os(Di.x)},${os(Di.y)},${os(Di.z)})),0.);return c+vec3(1.,.97,.90)*pow(d,mix(90.,5.,sqrt(ro)))*mix(5.,1.3,sqrt(ro));}
 vec3 tone(vec3 c){vec3 x=max(c-.60,0.);c=min(c,.60)+.40*(1.-exp(-x*2.1));return pow(c,vec3(1./2.2));}
 `,r0=`precision highp float;

@@ -67,7 +67,7 @@
   $$('.step').forEach(s => $$('button', s).forEach((b, i) => b.addEventListener('click', () => { const k = s.dataset.id, [a, z, n] = LIM[k]; R[k] = clamp(R[k] + (i ? n : -n), a, z); say(); }))); window.ROSE = R; say();
 
   /* ---- the story: words and picture always change together. Until scene.js has a stop ready ('live': the rose, 'all': the rest), its still stands there ---- */
-  const show = $('.show'), root = document.documentElement, caps = $$('.caps>li'), stills = $$('.still'), WORDS = [[-1, .5], [.57, 2.5], [2.57, 4.5], [4.57, innerWidth > innerHeight * .95 ? 5.7 : 5.6], [innerWidth > innerHeight * .95 ? 6.02 : 5.85, 9]];
+  const show = $('.show'), root = document.documentElement, caps = $$('.caps>li'), stills = $$('.still'), WORDS = [[-1, .5], [.74, 2.5], [2.57, 4.5], [4.57, innerWidth > innerHeight * .95 ? 5.7 : 5.6], [innerWidth > innerHeight * .95 ? 6.02 : 5.85, 9]];
   const story = () => {
     if (root.classList.contains('no3d')) return;
     const r = show.getBoundingClientRect(), f = clamp(-r.top / Math.max(1, r.height - innerHeight)) * 6.5, at = f < .6 ? 0 : f < 2.6 ? 1 : f < 4.6 ? 2 : f < 5.6 ? 3 : 4, up = root.classList.contains(at ? 'all' : 'live');
